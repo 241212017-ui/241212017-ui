@@ -96,24 +96,7 @@ AI & Data Science undergraduate at **NIT Delhi** with interests in Machine Learn
 
 ---
 
-# GitHub Analytics
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=241212017-ui&show_icons=true&theme=tokyonight"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=241212017-ui&layout=compact&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=241212017-ui&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=241212017-ui&theme=tokyonight&no-frame=true"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=241212017-ui&theme=tokyo-night"/>
-</p>
 
 ```yaml
 Currently:
